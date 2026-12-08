@@ -25,9 +25,10 @@ class Mantenimiento extends MY_Controller {
             'mantenimientos' => $this->Mantenimiento_model->obtener_todos($filtros)
         ];
 
-        $this->load->view('layout/header', $data);
+        $this->load->view('HEADER/header', $data);
+        $this->load->view('NAVEGACION/navegacion', $data);
         $this->load->view('mantenimiento/index', $data);
-        $this->load->view('layout/footer');
+        $this->load->view('FOOTER/footer');
     }
 
     public function crear()
@@ -177,9 +178,10 @@ class Mantenimiento extends MY_Controller {
             'equipos'          => $this->Equipo_model->obtener_todos()
         ];
 
-        $this->load->view('layout/header', $data);
+        $this->load->view('HEADER/header', $data);
+        $this->load->view('NAVEGACION/navegacion', $data);
         $this->load->view('mantenimiento/form', $data);
-        $this->load->view('layout/footer');
+        $this->load->view('FOOTER/footer');
     }
 
     public function marcar_estatus($id_mantenimiento = NULL)

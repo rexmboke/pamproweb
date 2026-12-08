@@ -29,9 +29,10 @@ class Equipos extends MY_Controller {
             'equipos'    => $this->Equipo_model->obtener_todos($filtros)
         ];
 
-        $this->load->view('layout/header', $data);
+        $this->load->view('HEADER/header', $data);
+        $this->load->view('NAVEGACION/navegacion', $data);
         $this->load->view('equipos/index', $data);
-        $this->load->view('layout/footer');
+        $this->load->view('FOOTER/footer');
     }
 
     public function alta()
@@ -153,9 +154,10 @@ class Equipos extends MY_Controller {
             'categorias'       => $this->Categoria_model->obtener_para_select($incluir_cat)
         ];
 
-        $this->load->view('layout/header', $data);
+        $this->load->view('HEADER/header', $data);
+        $this->load->view('NAVEGACION/navegacion', $data);
         $this->load->view('equipos/form', $data);
-        $this->load->view('layout/footer');
+        $this->load->view('FOOTER/footer');
     }
 
     public function eliminar($id_equipo = NULL)

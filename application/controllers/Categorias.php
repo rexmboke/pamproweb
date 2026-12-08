@@ -22,9 +22,10 @@ class Categorias extends MY_Controller {
             'categorias' => $this->Categoria_model->obtener_todas($buscar)
         ];
 
-        $this->load->view('layout/header', $data);
+        $this->load->view('HEADER/header', $data);
+        $this->load->view('NAVEGACION/navegacion', $data);
         $this->load->view('categorias/index', $data);
-        $this->load->view('layout/footer');
+        $this->load->view('FOOTER/footer');
     }
 
     public function crear()
@@ -40,9 +41,10 @@ class Categorias extends MY_Controller {
                 'categoria'  => NULL
             ];
 
-            $this->load->view('layout/header', $data);
+            $this->load->view('HEADER/header', $data);
+            $this->load->view('NAVEGACION/navegacion', $data);
             $this->load->view('categorias/form', $data);
-            $this->load->view('layout/footer');
+            $this->load->view('FOOTER/footer');
             return;
         }
 
@@ -86,9 +88,10 @@ class Categorias extends MY_Controller {
                 'categoria'  => $categoria
             ];
 
-            $this->load->view('layout/header', $data);
+            $this->load->view('HEADER/header', $data);
+            $this->load->view('NAVEGACION/navegacion', $data);
             $this->load->view('categorias/form', $data);
-            $this->load->view('layout/footer');
+            $this->load->view('FOOTER/footer');
             return;
         }
 

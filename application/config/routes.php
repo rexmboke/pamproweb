@@ -53,5 +53,54 @@ $route['default_controller'] = 'auth/login';
 $route['login'] = 'auth/login';
 $route['registro'] = 'auth/registro';
 $route['logout'] = 'auth/logout';
+
+// Equipos
+$route['equipos'] = 'equipos/index';
+$route['equipos/crear'] = 'equipos/crear';
+$route['equipos/alta'] = 'equipos/alta';
+$route['equipos/editar/(:num)'] = 'equipos/editar/$1';
+$route['equipos/eliminar/(:num)'] = 'equipos/eliminar/$1';
+
+// Categorías
+$route['categorias'] = 'categorias/index';
+$route['categorias/crear'] = 'categorias/crear';
+$route['categorias/editar/(:num)'] = 'categorias/editar/$1';
+$route['categorias/eliminar/(:num)'] = 'categorias/eliminar/$1';
+
+// Movimientos (Entradas y Salidas)
+$route['movimientos'] = 'movimientos/index';
+$route['movimientos/entradas'] = 'movimientos/entradas';
+$route['movimientos/salidas'] = 'movimientos/salidas';
+$route['movimientos/crear/(:any)'] = 'movimientos/crear/$1';
+$route['movimientos/editar/(:num)'] = 'movimientos/editar/$1';
+$route['movimientos/eliminar/(:num)'] = 'movimientos/eliminar/$1';
+
+// Mantenimiento
+$route['mantenimiento'] = 'mantenimiento/index';
+$route['mantenimiento/crear'] = 'mantenimiento/crear';
+$route['mantenimiento/editar/(:num)'] = 'mantenimiento/editar/$1';
+$route['mantenimiento/marcar_estatus/(:num)'] = 'mantenimiento/marcar_estatus/$1';
+$route['mantenimiento/eliminar/(:num)'] = 'mantenimiento/eliminar/$1';
+
+// Préstamos y Devoluciones
+$route['prestamos'] = 'prestamos/index';
+$route['prestamos/registrar'] = 'prestamos/registrar';
+$route['prestamos/editar/(:num)'] = 'prestamos/editar/$1';
+$route['prestamos/eliminar/(:num)'] = 'prestamos/eliminar/$1';
+$route['prestamos/procesar_devolucion'] = 'prestamos/procesar_devolucion';
+
+// Reportes
+$route['reportes'] = 'reportes/index';
+$route['reportes/existencias'] = 'reportes/existencias';
+$route['reportes/movimientos'] = 'reportes/movimientos';
+$route['reportes/mantenimiento'] = 'reportes/mantenimiento';
+$route['reportes/prestamos'] = 'reportes/prestamos';
+
+// Usuarios
+$route['usuarios'] = 'usuarios/index';
+$route['usuarios/crear'] = 'usuarios/crear';
+$route['usuarios/editar/(:num)'] = 'usuarios/editar/$1';
+$route['usuarios/eliminar/(:num)'] = 'usuarios/eliminar/$1';
+
 $route['404_override'] = '';
 $route['translate_uri_dashes'] = FALSE;

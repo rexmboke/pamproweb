@@ -143,9 +143,10 @@ class Movimientos extends MY_Controller {
             'equipos'          => ($modo === 'editar') ? $this->Equipo_model->obtener_todos() : $this->Equipo_model->obtener_activos_inventario()
         ];
 
-        $this->load->view('layout/header', $data);
+        $this->load->view('HEADER/header', $data);
+        $this->load->view('NAVEGACION/navegacion', $data);
         $this->load->view('movimientos/form', $data);
-        $this->load->view('layout/footer');
+        $this->load->view('FOOTER/footer');
     }
 
     public function eliminar($id_movimiento = NULL)
@@ -198,9 +199,10 @@ class Movimientos extends MY_Controller {
             'total_unidades'  => $total_unidades
         ];
 
-        $this->load->view('layout/header', $data);
+        $this->load->view('HEADER/header', $data);
+        $this->load->view('NAVEGACION/navegacion', $data);
         $this->load->view('movimientos/index', $data);
-        $this->load->view('layout/footer');
+        $this->load->view('FOOTER/footer');
     }
 
     private function _reglas_validacion()

@@ -24,9 +24,10 @@ class Usuarios extends MY_Controller {
             'mi_id'      => $this->usuario_actual['id_usuario']
         ];
 
-        $this->load->view('layout/header', $data);
+        $this->load->view('HEADER/header', $data);
+        $this->load->view('NAVEGACION/navegacion', $data);
         $this->load->view('usuarios/index', $data);
-        $this->load->view('layout/footer');
+        $this->load->view('FOOTER/footer');
     }
 
     public function crear()
@@ -42,9 +43,10 @@ class Usuarios extends MY_Controller {
                 'usuario'    => NULL
             ];
 
-            $this->load->view('layout/header', $data);
+            $this->load->view('HEADER/header', $data);
+            $this->load->view('NAVEGACION/navegacion', $data);
             $this->load->view('usuarios/form', $data);
-            $this->load->view('layout/footer');
+            $this->load->view('FOOTER/footer');
             return;
         }
 
@@ -91,9 +93,10 @@ class Usuarios extends MY_Controller {
                 'usuario'    => $usuario
             ];
 
-            $this->load->view('layout/header', $data);
+            $this->load->view('HEADER/header', $data);
+            $this->load->view('NAVEGACION/navegacion', $data);
             $this->load->view('usuarios/form', $data);
-            $this->load->view('layout/footer');
+            $this->load->view('FOOTER/footer');
             return;
         }
 

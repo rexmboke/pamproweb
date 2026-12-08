@@ -50,9 +50,10 @@ class Reportes extends MY_Controller {
             'stock_bajo'     => $stock_bajo
         ];
 
-        $this->load->view('layout/header', $data);
+        $this->load->view('HEADER/header', $data);
+        $this->load->view('NAVEGACION/navegacion', $data);
         $this->load->view('reportes/existencias', $data);
-        $this->load->view('layout/footer');
+        $this->load->view('FOOTER/footer');
     }
 
     public function movimientos()
@@ -84,9 +85,10 @@ class Reportes extends MY_Controller {
             'unidades_salida'  => $unidades_salida
         ];
 
-        $this->load->view('layout/header', $data);
+        $this->load->view('HEADER/header', $data);
+        $this->load->view('NAVEGACION/navegacion', $data);
         $this->load->view('reportes/movimientos', $data);
-        $this->load->view('layout/footer');
+        $this->load->view('FOOTER/footer');
     }
 
     public function mantenimiento()
@@ -116,9 +118,10 @@ class Reportes extends MY_Controller {
             'no_funcionan'    => $no_funcionan
         ];
 
-        $this->load->view('layout/header', $data);
+        $this->load->view('HEADER/header', $data);
+        $this->load->view('NAVEGACION/navegacion', $data);
         $this->load->view('reportes/mantenimiento', $data);
-        $this->load->view('layout/footer');
+        $this->load->view('FOOTER/footer');
     }
 
     public function prestamos()
@@ -159,8 +162,9 @@ class Reportes extends MY_Controller {
             'devoluciones_tardias' => $devoluciones_tardias
         ];
 
-        $this->load->view('layout/header', $data);
+        $this->load->view('HEADER/header', $data);
+        $this->load->view('NAVEGACION/navegacion', $data);
         $this->load->view('reportes/prestamos', $data);
-        $this->load->view('layout/footer');
+        $this->load->view('FOOTER/footer');
     }
 }

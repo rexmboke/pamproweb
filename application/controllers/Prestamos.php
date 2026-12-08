@@ -24,9 +24,10 @@ class Prestamos extends MY_Controller {
             'prestamos'  => $this->Prestamo_model->obtener_todos($filtros)
         ];
 
-        $this->load->view('layout/header', $data);
+        $this->load->view('HEADER/header', $data);
+        $this->load->view('NAVEGACION/navegacion', $data);
         $this->load->view('prestamos/index', $data);
-        $this->load->view('layout/footer');
+        $this->load->view('FOOTER/footer');
     }
 
     public function registrar()
@@ -216,9 +217,10 @@ class Prestamos extends MY_Controller {
             'prestamos_activos' => $this->Prestamo_model->obtener_prestamos_activos()
         ];
 
-        $this->load->view('layout/header', $data);
+        $this->load->view('HEADER/header', $data);
+        $this->load->view('NAVEGACION/navegacion', $data);
         $this->load->view('prestamos/devoluciones', $data);
-        $this->load->view('layout/footer');
+        $this->load->view('FOOTER/footer');
     }
 
     private function _render_registrar($error_formulario = '')
@@ -230,9 +232,10 @@ class Prestamos extends MY_Controller {
             'equipos_disponibles' => $this->Prestamo_model->obtener_equipos_disponibles()
         ];
 
-        $this->load->view('layout/header', $data);
+        $this->load->view('HEADER/header', $data);
+        $this->load->view('NAVEGACION/navegacion', $data);
         $this->load->view('prestamos/registrar', $data);
-        $this->load->view('layout/footer');
+        $this->load->view('FOOTER/footer');
     }
 
     private function _render_editar($prestamo, $error_formulario = '')
@@ -245,9 +248,10 @@ class Prestamos extends MY_Controller {
             'equipos'          => $this->Prestamo_model->obtener_equipos_para_edicion((int) $prestamo['id_equipo'])
         ];
 
-        $this->load->view('layout/header', $data);
+        $this->load->view('HEADER/header', $data);
+        $this->load->view('NAVEGACION/navegacion', $data);
         $this->load->view('prestamos/editar', $data);
-        $this->load->view('layout/footer');
+        $this->load->view('FOOTER/footer');
     }
 
     private function _reglas_base()
